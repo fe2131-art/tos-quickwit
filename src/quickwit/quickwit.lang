@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Quickwit TOS 7 Docker application.
+# File name MUST be: quickwit.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit 是运行在您的 TerraMaster NAS 单个容器中的日志与追踪搜索引擎，带 Web 界面和兼容 Elasticsearch 的 REST API。基于官方 quickwit/quickwit Docker Hub 容器镜像打包（Apache-2.0）。索引和元数据保存在应用数据文件夹中，使用文件型元数据存储，无需外部数据库或对象存储。它没有身份验证：任何能访问它的人都可以创建和删除索引、写入和搜索文档。仅发布 REST/UI 端口，因此请通过 REST API 写入；OTLP、Jaeger 和 gRPC 端口不发布。它使用明文 HTTP，请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 103 MB。"
+
+[zh-hk]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit 是運行在您的 TerraMaster NAS 單個容器中的日誌與追蹤搜尋引擎，帶 Web 介面和相容 Elasticsearch 的 REST API。基於官方 quickwit/quickwit Docker Hub 容器映像打包（Apache-2.0）。索引和中繼資料儲存在應用程式資料夾中，使用檔案型中繼資料儲存，無需外部資料庫或物件儲存。它沒有身分驗證：任何能存取它的人都可以建立和刪除索引、寫入和搜尋文件。僅發布 REST/UI 連接埠，因此請透過 REST API 寫入；OTLP、Jaeger 和 gRPC 連接埠不發布。它使用明文 HTTP，請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 103 MB。"
+
+[en-us]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit is a log and trace search engine with a web UI and an Elasticsearch-compatible REST API, in a single container on your TerraMaster NAS. Packaged from the official quickwit/quickwit Docker Hub container image (Apache-2.0). Indexes and metadata are stored in the app data folder with a file-backed metastore; no external database or object storage is needed. It has no authentication: anyone who can reach it can create and delete indexes and ingest and search documents. Only the REST/UI port is published, so ingest through the REST API; OTLP, Jaeger and gRPC ports are not published. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. First download about 103 MB."
+
+[ko-kr]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit는 TerraMaster NAS의 단일 컨테이너에서 실행되는 웹 UI와 Elasticsearch 호환 REST API를 갖춘 로그 및 트레이스 검색 엔진입니다. 공식 quickwit/quickwit Docker Hub 컨테이너 이미지(Apache-2.0)를 기반으로 패키징되었습니다. 인덱스와 메타데이터는 파일 기반 메타스토어와 함께 앱 데이터 폴더에 저장되며 외부 데이터베이스나 오브젝트 스토리지가 필요 없습니다. 인증이 없습니다: 접근할 수 있는 누구나 인덱스를 만들고 삭제하고 문서를 수집하고 검색할 수 있습니다. REST/UI 포트만 공개되므로 REST API로 수집하세요. OTLP, Jaeger, gRPC 포트는 공개되지 않습니다. 평문 HTTP를 사용하므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 첫 다운로드 약 103 MB."
+
+[ja-jp]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit は、TerraMaster NAS 上の単一コンテナで動作する、Web UI と Elasticsearch 互換 REST API を備えたログ／トレース検索エンジンです。公式 quickwit/quickwit Docker Hub コンテナイメージ（Apache-2.0）からパッケージングされています。インデックスとメタデータはファイルベースのメタストアでアプリのデータフォルダに保存され、外部データベースやオブジェクトストレージは不要です。認証はありません。到達できる人は誰でもインデックスの作成・削除、ドキュメントの投入・検索ができます。公開ポートは REST/UI のみのため、投入は REST API 経由で行ってください。OTLP、Jaeger、gRPC のポートは公開されません。平文 HTTP のため、信頼できる LAN でのみ使用し、インターネットには決して公開しないでください。初回ダウンロードは約 103 MB です。"
+
+[de-de]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit ist eine Suchmaschine für Logs und Traces mit Web-UI und Elasticsearch-kompatibler REST-API, in einem einzigen Container auf Ihrem TerraMaster NAS. Paketiert aus dem offiziellen quickwit/quickwit Docker-Hub-Container-Image (Apache-2.0). Indizes und Metadaten werden mit einem dateibasierten Metastore im App-Datenordner gespeichert; keine externe Datenbank oder Objektspeicher nötig. Es gibt keine Authentifizierung: Jeder, der es erreichen kann, kann Indizes erstellen und löschen sowie Dokumente einspielen und durchsuchen. Nur der REST/UI-Port ist veröffentlicht, spielen Sie daher über die REST-API ein; OTLP-, Jaeger- und gRPC-Ports sind nicht veröffentlicht. Es nutzt unverschlüsseltes HTTP, verwenden Sie es daher nur in einem vertrauenswürdigen LAN und stellen Sie es niemals ins Internet. Erster Download ca. 103 MB."
+
+[fr-fr]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit est un moteur de recherche de journaux et de traces avec interface Web et API REST compatible Elasticsearch, dans un seul conteneur sur votre NAS TerraMaster. Empaqueté à partir de l'image de conteneur officielle quickwit/quickwit de Docker Hub (Apache-2.0). Les index et métadonnées sont stockés dans le dossier de données de l'application avec un metastore basé sur fichiers ; aucune base de données externe ni stockage objet n'est requis. Il n'y a aucune authentification : quiconque peut l'atteindre peut créer et supprimer des index, ingérer et rechercher des documents. Seul le port REST/UI est publié, ingérez donc via l'API REST ; les ports OTLP, Jaeger et gRPC ne sont pas publiés. Il utilise HTTP en clair, utilisez-le donc uniquement sur un réseau local de confiance et ne l'exposez jamais à Internet. Premier téléchargement d'environ 103 Mo."
+
+[it-it]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit è un motore di ricerca per log e trace con interfaccia Web e API REST compatibile con Elasticsearch, in un singolo container sul tuo NAS TerraMaster. Pacchettizzato dall'immagine container ufficiale quickwit/quickwit di Docker Hub (Apache-2.0). Indici e metadati sono salvati nella cartella dati dell'app con un metastore su file; non serve alcun database esterno né storage a oggetti. Non ha autenticazione: chiunque possa raggiungerlo può creare ed eliminare indici e inserire e cercare documenti. È pubblicata solo la porta REST/UI, quindi inserisci tramite l'API REST; le porte OTLP, Jaeger e gRPC non sono pubblicate. Usa HTTP in chiaro, quindi usalo solo su una LAN fidata e non esporlo mai a Internet. Primo download circa 103 MB."
+
+[es-es]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit es un motor de búsqueda de registros y trazas con interfaz web y API REST compatible con Elasticsearch, en un único contenedor en su NAS TerraMaster. Empaquetado desde la imagen de contenedor oficial quickwit/quickwit de Docker Hub (Apache-2.0). Los índices y metadatos se guardan en la carpeta de datos de la aplicación con un metastore basado en archivos; no se necesita ninguna base de datos externa ni almacenamiento de objetos. No tiene autenticación: cualquiera que pueda acceder puede crear y eliminar índices e ingerir y buscar documentos. Solo se publica el puerto REST/UI, así que ingiera mediante la API REST; los puertos OTLP, Jaeger y gRPC no se publican. Usa HTTP sin cifrar, así que úselo solo en una LAN de confianza y nunca lo exponga a Internet. Primera descarga de unos 103 MB."
+
+[hu-hu]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "A Quickwit napló- és nyomkövetés-kereső motor webes felülettel és Elasticsearch-kompatibilis REST API-val, egyetlen konténerben a TerraMaster NAS-on. A hivatalos quickwit/quickwit Docker Hub konténerképből csomagolva (Apache-2.0). Az indexek és metaadatok fájlalapú metastore-ral az alkalmazás adatkönyvtárában tárolódnak; nincs szükség külső adatbázisra vagy objektumtárolóra. Nincs hitelesítés: bárki, aki eléri, indexeket hozhat létre és törölhet, dokumentumokat tölthet be és kereshet. Csak a REST/UI port van közzétéve, ezért a REST API-n keresztül töltsön be; az OTLP, Jaeger és gRPC portok nincsenek közzétéve. Titkosítatlan HTTP-t használ, ezért csak megbízható LAN-on használja, és soha ne tegye ki az internetre. Első letöltés kb. 103 MB."
+
+[pl-pl]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit to wyszukiwarka logów i śladów z interfejsem Web i API REST zgodnym z Elasticsearch, w jednym kontenerze na Twoim NAS TerraMaster. Spakowane z oficjalnego obrazu kontenera quickwit/quickwit z Docker Hub (Apache-2.0). Indeksy i metadane są przechowywane w folderze danych aplikacji w metastore opartym na plikach; nie jest potrzebna zewnętrzna baza danych ani magazyn obiektów. Nie ma uwierzytelniania: każdy, kto może do niego dotrzeć, może tworzyć i usuwać indeksy oraz wgrywać i przeszukiwać dokumenty. Opublikowany jest tylko port REST/UI, więc wgrywaj przez API REST; porty OTLP, Jaeger i gRPC nie są opublikowane. Używa niezaszyfrowanego HTTP, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj do Internetu. Pierwsze pobranie ok. 103 MB."
+
+[tr-tr]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan, web arayüzü ve Elasticsearch uyumlu REST API'si olan bir günlük ve iz arama motorudur. Resmi quickwit/quickwit Docker Hub kapsayıcı görüntüsünden paketlenmiştir (Apache-2.0). Dizinler ve meta veriler, dosya tabanlı bir metastore ile uygulama veri klasöründe saklanır; harici veritabanı veya nesne depolama gerekmez. Kimlik doğrulaması yoktur: ona ulaşabilen herkes dizin oluşturup silebilir, belge ekleyip arayabilir. Yalnızca REST/UI bağlantı noktası yayınlanır, bu yüzden REST API üzerinden ekleyin; OTLP, Jaeger ve gRPC bağlantı noktaları yayınlanmaz. Düz HTTP kullanır, bu yüzden yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. İlk indirme yaklaşık 103 MB."
+
+[ru-ru]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit — поисковая система для журналов и трассировок с веб-интерфейсом и REST API, совместимым с Elasticsearch, в одном контейнере на вашем TerraMaster NAS. Упаковано из официального образа контейнера quickwit/quickwit с Docker Hub (Apache-2.0). Индексы и метаданные хранятся в папке данных приложения в файловом метасторе; внешняя база данных или объектное хранилище не нужны. Аутентификации нет: любой, кто может до него добраться, может создавать и удалять индексы, загружать и искать документы. Опубликован только порт REST/UI, поэтому загружайте через REST API; порты OTLP, Jaeger и gRPC не опубликованы. Используется обычный HTTP, поэтому используйте только в доверенной локальной сети и никогда не открывайте в интернет. Первая загрузка около 103 МБ."
+
+[pt-pt]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "O Quickwit é um motor de pesquisa de registos e rastreios com interface Web e API REST compatível com Elasticsearch, num único contentor no seu NAS TerraMaster. Empacotado a partir da imagem de contentor oficial quickwit/quickwit do Docker Hub (Apache-2.0). Os índices e metadados são guardados na pasta de dados da aplicação com um metastore baseado em ficheiros; não é necessária nenhuma base de dados externa nem armazenamento de objetos. Não tem autenticação: qualquer pessoa que o consiga alcançar pode criar e eliminar índices e ingerir e pesquisar documentos. Só a porta REST/UI é publicada, por isso ingira através da API REST; as portas OTLP, Jaeger e gRPC não são publicadas. Usa HTTP simples, por isso use-o apenas numa LAN de confiança e nunca o exponha à Internet. Primeira transferência de cerca de 103 MB."
+
+[cs-cz]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit je vyhledávač logů a tras s webovým rozhraním a REST API kompatibilním s Elasticsearch, v jediném kontejneru na vašem NAS TerraMaster. Zabalené z oficiálního obrazu kontejneru quickwit/quickwit z Docker Hub (Apache-2.0). Indexy a metadata jsou uloženy ve složce dat aplikace v souborovém metastoru; není potřeba žádná externí databáze ani objektové úložiště. Nemá žádné ověřování: každý, kdo se k němu dostane, může vytvářet a mazat indexy a vkládat a vyhledávat dokumenty. Publikovaný je pouze port REST/UI, vkládejte tedy přes REST API; porty OTLP, Jaeger a gRPC publikované nejsou. Používá nešifrované HTTP, používejte jej tedy pouze v důvěryhodné síti LAN a nikdy jej nevystavujte internetu. První stažení asi 103 MB."
+
+[da-dk]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit er en søgemaskine til logs og traces med web-UI og Elasticsearch-kompatibel REST API, i en enkelt container på din TerraMaster NAS. Pakket fra det officielle quickwit/quickwit Docker Hub-containerimage (Apache-2.0). Indekser og metadata gemmes i appens datamappe med et filbaseret metastore; ingen ekstern database eller objektlagring er nødvendig. Der er ingen godkendelse: enhver, der kan nå den, kan oprette og slette indekser samt indlæse og søge dokumenter. Kun REST/UI-porten er publiceret, så indlæs via REST API'en; OTLP-, Jaeger- og gRPC-porte er ikke publiceret. Den bruger ukrypteret HTTP, så brug den kun på et betroet LAN og eksponér den aldrig til internettet. Første download ca. 103 MB."
+
+[nl-nl]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit is een zoekmachine voor logs en traces met web-UI en een Elasticsearch-compatibele REST API, in één container op uw TerraMaster NAS. Verpakt vanuit het officiële quickwit/quickwit Docker Hub-containerimage (Apache-2.0). Indexen en metadata worden opgeslagen in de datamap van de app met een bestandsgebaseerde metastore; geen externe database of objectopslag nodig. Er is geen authenticatie: iedereen die het kan bereiken, kan indexen maken en verwijderen en documenten invoeren en doorzoeken. Alleen de REST/UI-poort is gepubliceerd, voer dus in via de REST API; OTLP-, Jaeger- en gRPC-poorten zijn niet gepubliceerd. Het gebruikt onversleutelde HTTP, gebruik het dus alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Eerste download ongeveer 103 MB."
+
+[nb-no]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit er en søkemotor for logger og spor med web-UI og Elasticsearch-kompatibel REST API, i én enkelt container på din TerraMaster NAS. Pakket fra det offisielle quickwit/quickwit Docker Hub-containerbildet (Apache-2.0). Indekser og metadata lagres i appens datamappe med et filbasert metastore; ingen ekstern database eller objektlagring er nødvendig. Det har ingen autentisering: alle som kan nå den, kan opprette og slette indekser og legge inn og søke i dokumenter. Bare REST/UI-porten er publisert, så legg inn via REST API-et; OTLP-, Jaeger- og gRPC-porter er ikke publisert. Den bruker ukryptert HTTP, så bruk den bare på et pålitelig LAN og eksponer den aldri mot internett. Første nedlasting ca. 103 MB."
+
+[sv-se]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit är en sökmotor för loggar och spår med webbgränssnitt och Elasticsearch-kompatibelt REST API, i en enda container på din TerraMaster NAS. Paketerad från den officiella quickwit/quickwit Docker Hub-containeravbilden (Apache-2.0). Index och metadata lagras i appens datamapp med ett filbaserat metastore; ingen extern databas eller objektlagring behövs. Det har ingen autentisering: alla som kan nå den kan skapa och radera index samt mata in och söka dokument. Endast REST/UI-porten publiceras, så mata in via REST API:et; OTLP-, Jaeger- och gRPC-portar publiceras inte. Den använder okrypterad HTTP, så använd den bara på ett betrott LAN och exponera den aldrig mot internet. Första nedladdning ca 103 MB."
+
+[el-gr]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Το Quickwit είναι μια μηχανή αναζήτησης αρχείων καταγραφής και ιχνών με διεπαφή Web και REST API συμβατό με Elasticsearch, σε ένα μόνο κοντέινερ στο TerraMaster NAS σας. Συσκευασμένο από την επίσημη εικόνα κοντέινερ quickwit/quickwit του Docker Hub (Apache-2.0). Τα ευρετήρια και τα μεταδεδομένα αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής με metastore βασισμένο σε αρχεία· δεν χρειάζεται εξωτερική βάση δεδομένων ή αποθήκευση αντικειμένων. Δεν έχει έλεγχο ταυτότητας: όποιος μπορεί να το φτάσει μπορεί να δημιουργεί και να διαγράφει ευρετήρια και να εισάγει και να αναζητά έγγραφα. Δημοσιεύεται μόνο η θύρα REST/UI, οπότε εισάγετε μέσω του REST API· οι θύρες OTLP, Jaeger και gRPC δεν δημοσιεύονται. Χρησιμοποιεί απλό HTTP, οπότε χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 103 MB."
+
+[ro-ro]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit este un motor de căutare pentru jurnale și urme, cu interfață Web și API REST compatibil cu Elasticsearch, într-un singur container pe NAS-ul dvs. TerraMaster. Împachetat din imaginea oficială de container quickwit/quickwit de pe Docker Hub (Apache-2.0). Indexurile și metadatele sunt stocate în folderul de date al aplicației, cu un metastore bazat pe fișiere; nu este necesară nicio bază de date externă sau stocare de obiecte. Nu are autentificare: oricine îl poate accesa poate crea și șterge indexuri și poate ingera și căuta documente. Este publicat doar portul REST/UI, deci ingerați prin API-ul REST; porturile OTLP, Jaeger și gRPC nu sunt publicate. Folosește HTTP simplu, deci folosiți-l doar într-o rețea LAN de încredere și nu îl expuneți niciodată la internet. Prima descărcare de aproximativ 103 MB."
+
+[th-th]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit เป็นเครื่องมือค้นหาบันทึกและเทรซที่มี Web UI และ REST API ที่เข้ากันได้กับ Elasticsearch ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ บรรจุจากอิมเมจคอนเทนเนอร์ทางการ quickwit/quickwit บน Docker Hub (Apache-2.0) ดัชนีและข้อมูลเมตาถูกเก็บไว้ในโฟลเดอร์ข้อมูลของแอปด้วย metastore แบบไฟล์ ไม่ต้องใช้ฐานข้อมูลภายนอกหรือที่เก็บอ็อบเจ็กต์ ไม่มีการยืนยันตัวตน: ใครก็ตามที่เข้าถึงได้สามารถสร้างและลบดัชนี นำเข้าและค้นหาเอกสารได้ เปิดเผยเฉพาะพอร์ต REST/UI ดังนั้นให้นำเข้าผ่าน REST API พอร์ต OTLP, Jaeger และ gRPC ไม่ได้เปิดเผย ใช้ HTTP แบบธรรมดา ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดเผยสู่อินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 103 MB"
+
+[vi-vn]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit là công cụ tìm kiếm nhật ký và dấu vết với giao diện Web và REST API tương thích Elasticsearch, trong một vùng chứa duy nhất trên NAS TerraMaster của bạn. Đóng gói từ hình ảnh vùng chứa chính thức quickwit/quickwit trên Docker Hub (Apache-2.0). Chỉ mục và siêu dữ liệu được lưu trong thư mục dữ liệu của ứng dụng với metastore dựa trên tệp; không cần cơ sở dữ liệu bên ngoài hay lưu trữ đối tượng. Nó không có xác thực: bất kỳ ai truy cập được đều có thể tạo và xóa chỉ mục, nạp và tìm kiếm tài liệu. Chỉ cổng REST/UI được công bố, vì vậy hãy nạp qua REST API; các cổng OTLP, Jaeger và gRPC không được công bố. Nó dùng HTTP thuần, vì vậy chỉ dùng trên LAN đáng tin cậy và không bao giờ phơi bày ra internet. Lần tải đầu tiên khoảng 103 MB."
+
+[id-id]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit adalah mesin pencari log dan trace dengan UI web dan REST API yang kompatibel dengan Elasticsearch, dalam satu kontainer di NAS TerraMaster Anda. Dikemas dari image kontainer resmi quickwit/quickwit di Docker Hub (Apache-2.0). Indeks dan metadata disimpan di folder data aplikasi dengan metastore berbasis file; tidak diperlukan database eksternal atau penyimpanan objek. Tidak ada autentikasi: siapa pun yang dapat menjangkaunya dapat membuat dan menghapus indeks serta memasukkan dan mencari dokumen. Hanya port REST/UI yang diterbitkan, jadi masukkan melalui REST API; port OTLP, Jaeger, dan gRPC tidak diterbitkan. Menggunakan HTTP biasa, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 103 MB."
+
+[ar-sa]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit هو محرك بحث للسجلات والتتبعات مع واجهة ويب وواجهة REST API متوافقة مع Elasticsearch، في حاوية واحدة على جهاز TerraMaster NAS الخاص بك. مُعبأ من صورة الحاوية الرسمية quickwit/quickwit على Docker Hub (Apache-2.0). تُحفظ الفهارس والبيانات الوصفية في مجلد بيانات التطبيق باستخدام metastore قائم على الملفات؛ لا حاجة إلى قاعدة بيانات خارجية أو تخزين كائنات. لا توجد مصادقة: يمكن لأي شخص يصل إليه إنشاء الفهارس وحذفها وإدخال المستندات والبحث فيها. يُنشر منفذ REST/UI فقط، لذا أدخل عبر REST API؛ منافذ OTLP وJaeger وgRPC غير منشورة. يستخدم HTTP عاديًا، لذا استخدمه فقط على شبكة LAN موثوقة ولا تعرضه أبدًا للإنترنت. التنزيل الأول حوالي 103 MB."
+
+[he-il]
+name = "Quickwit"
+auth = "__PUBLISHER__"
+descript = "Quickwit הוא מנוע חיפוש ללוגים ועקבות עם ממשק Web ו-REST API תואם Elasticsearch, במכל יחיד על ה-TerraMaster NAS שלך. ארוז מתמונת המכל הרשמית quickwit/quickwit ב-Docker Hub (Apache-2.0). האינדקסים והמטא-נתונים נשמרים בתיקיית הנתונים של האפליקציה עם metastore מבוסס קבצים; אין צורך במסד נתונים חיצוני או באחסון אובייקטים. אין אימות: כל מי שיכול להגיע אליו יכול ליצור ולמחוק אינדקסים ולהזין ולחפש מסמכים. רק פורט REST/UI מפורסם, לכן הזינו דרך REST API; פורטי OTLP, Jaeger ו-gRPC אינם מפורסמים. הוא משתמש ב-HTTP רגיל, לכן השתמשו בו רק ב-LAN מהימן ולעולם אל תחשפו אותו לאינטרנט. הורדה ראשונה כ-103 MB."
