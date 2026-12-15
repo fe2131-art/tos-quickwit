@@ -20,14 +20,19 @@ services:
     image: quickwit/quickwit:v0.9.3
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image declares no User
+    # (config.User empty, verified from the registry
+    # config blob). Runs as 1000:1000; the TOS
+    # installer chowns the data folder to this user.
+    user: "1000:1000"
     command: ["run"]
+    # The TOS data folder is Quickwit's data
+    # directory: indexes/ holds the file-backed
+    # metastore (one metastore.json per index) and
+    # the index splits. An empty folder is safe:
+    # first start creates what it needs (verified
+    # live).
     volumes:
-      # The TOS data folder is Quickwit's data
-      # directory: indexes/ holds the file-backed
-      # metastore (one metastore.json per index) and
-      # the index splits. An empty folder is safe:
-      # first start creates what it needs (verified
-      # live).
       - /Volume1/DockerAppData/__APP_ID__/data:/quickwit/qwdata
     # REST API / web UI port only (7280 inside the
     # container). Quickwit also opens gRPC and
